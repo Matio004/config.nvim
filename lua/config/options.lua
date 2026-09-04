@@ -4,6 +4,7 @@
 
 vim.opt.relativenumber = false
 vim.opt.foldenable = false
+vim.opt.fillchars:append({ diff = "-" })
 
 vim.opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
 
